@@ -1,8 +1,10 @@
 # 🧭 A* Pathfinding Robot Navigator
 
+A C# implementation of A* pathfinding for a grid-based robot simulator. It uses a priority queue and Manhattan distance to find a path around obstacles, then converts the path into turns and forward movements. The demo below uses a 9×9 grid.
+
 โปรเจคนี้คือการ Implement อัลกอริทึม A* (A-Star) ด้วยภาษา C# เพื่อใช้ในการค้นหาเส้นทางที่สั้นที่สุดสำหรับหุ่นยนต์แบบตาราง (Grid-based Environment) และนำเส้นทาง (Path) ที่ได้ไปสั่งการควบคุมหุ่นยนต์จริงในโปรแกรม Simulator
 
-![[GIF of the robot solving the 9x9 grid]](./media/AstarDemo.gif)
+![Robot simulation of A* pathfinding on a 9×9 grid](./media/AstarDemo.gif)
 
 ---
 
@@ -64,7 +66,7 @@ struct PQNode
 
 ในโค้ด `setup()` มีการกำหนดสนามทดสอบขนาด 9x9 โดย `0` คือทางเดิน และ `1` คือสิ่งกีดขวาง (กำแพง)
 
-![](./media/9x9_grid_map.png)
+![9×9 test grid](./media/9x9_grid_map.png)
 
 ```csharp
 // Grid (0=Path, 1=Wall)
