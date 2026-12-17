@@ -8,6 +8,10 @@ A C# implementation of A* pathfinding for a grid-based robot simulator. It uses 
 
 ---
 
+## Usage example
+
+In the 9×9 simulator demo, the robot starts at `(1, 1)` and searches for a route to `(5, 4)`. A* avoids wall cells, and the path-following logic converts each grid step into turns and forward movements.
+
 ## 🎯 เป้าหมายของโปรเจค
 
 1.  **Implement Astar Algorithm:** สร้างอัลกอริทึม A* จากศูนย์ (Scratch) รวมถึงโครงสร้างข้อมูลที่จำเป็นอย่าง **Priority Queue**
